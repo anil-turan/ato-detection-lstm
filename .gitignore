@@ -10,8 +10,7 @@ outputs/models/*.keras
 __pycache__/
 *.pyc
 
-# Claude / editör / sistem
-.claude/
+# Editör / sistem
 .DS_Store
 .Rhistory
 .ipynb_checkpoints/
